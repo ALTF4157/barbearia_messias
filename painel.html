@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#08142c">
+    <title>Painel do barbeiro | Barbearia Messias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topo">
+        <a class="marca" href="index.html" aria-label="Barbearia Messias - início">
+            <img class="marca-logo" src="logo_barbearia.webp" alt="">
+            <span>BARBEARIA <strong>MESSIAS</strong></span>
+        </a>
+        <nav aria-label="Navegação principal">
+            <a href="index.html">Ver site</a>
+            <a href="agendamento.html">Agendamento</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="pagina-hero">
+            <p class="chamada">ACESSO EXCLUSIVO</p>
+            <h1>Painel do barbeiro</h1>
+            <p>Entre para acompanhar pedidos e ajustar os serviços da barbearia.</p>
+        </section>
+
+        <section class="painel-conteudo">
+            <form class="painel-card painel-login" id="login-form">
+                <h2>Acessar agenda</h2>
+                <label class="campo">
+                    E-mail
+                    <input id="login-email" type="email" autocomplete="username" required>
+                </label>
+                <label class="campo">
+                    Senha
+                    <input id="login-password" type="password" autocomplete="current-password" required>
+                </label>
+                <button class="botao botao-dourado" type="submit">Entrar</button>
+                <p class="painel-status" id="login-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <div id="barber-dashboard" hidden>
+                <div class="painel-toolbar">
+                    <p class="painel-status" id="dashboard-status" role="status" aria-live="polite"></p>
+                    <div class="painel-acoes">
+                        <button class="botao botao-contorno" id="refresh-dashboard" type="button">Atualizar</button>
+                        <button class="botao botao-contorno" id="logout-button" type="button">Sair</button>
+                    </div>
+                </div>
+
+                <section class="painel-card">
+                    <h2>Pedidos e próximos horários</h2>
+                    <div class="painel-lista" id="appointment-list"></div>
+                </section>
+
+                <section class="painel-card painel-servicos">
+                    <h2>Serviços e duração</h2>
+                    <p class="painel-ajuda">Defina quanto tempo cada serviço leva. Isso permite calcular os horários disponíveis.</p>
+                    <div class="painel-lista" id="service-list"></div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase/client-config.js"></script>
+    <script src="supabase/client.js"></script>
+    <script src="painel.js"></script>
+</body>
+</html>

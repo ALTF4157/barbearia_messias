@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solicite um horário na Barbearia Messias em Loreto, Maranhão.">
+    <meta name="theme-color" content="#08142c">
+    <title>Agendar horário | Barbearia Messias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topo">
+        <a class="marca" href="index.html" aria-label="Barbearia Messias - início">
+            <img class="marca-logo" src="logo_barbearia.webp" alt="Logo da Barbearia Messias">
+            <span>BARBEARIA <strong>MESSIAS</strong></span>
+        </a>
+        <nav aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="servicos.html">Serviços</a>
+            <a class="nav-agendar" href="agendamento.html" aria-current="page">Agendar</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="pagina-hero">
+            <p class="chamada">SEU HORÁRIO, DO SEU JEITO</p>
+            <h1>Solicite seu agendamento</h1>
+            <p>Escolha o serviço e um horário disponível. O pedido fica pendente até a confirmação do barbeiro.</p>
+        </section>
+
+        <section class="agendamento-conteudo">
+            <form class="agendamento-card" id="booking-form">
+                <div class="agendamento-campos">
+                    <label class="campo">
+                        Serviço
+                        <select id="booking-service" required disabled>
+                            <option value="">Carregando serviços...</option>
+                        </select>
+                    </label>
+                    <label class="campo">
+                        Data
+                        <input id="booking-date" type="date" required disabled>
+                    </label>
+                    <label class="campo">
+                        Horário disponível
+                        <select id="booking-time" required disabled>
+                            <option value="">Escolha o serviço e a data</option>
+                        </select>
+                    </label>
+                    <label class="campo">
+                        Seu nome
+                        <input id="booking-name" type="text" autocomplete="name" maxlength="100" required>
+                    </label>
+                    <label class="campo">
+                        WhatsApp para contato
+                        <input id="booking-phone" type="tel" autocomplete="tel" maxlength="24" required>
+                    </label>
+                </div>
+                <button class="botao botao-dourado agendamento-enviar" id="booking-submit" type="submit" disabled>
+                    Solicitar agendamento
+                </button>
+                <p class="agendamento-status" id="booking-status" role="status" aria-live="polite">
+                    Carregando a agenda...
+                </p>
+                <a class="link-dourado" href="https://wa.me/5599984889832" target="_blank" rel="noopener noreferrer">
+                    Prefere falar direto? Chame no WhatsApp ↗
+                </a>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <a class="marca marca-rodape" href="index.html">
+            <img class="marca-logo" src="logo_barbearia.webp" alt="">
+            <span>BARBEARIA <strong>MESSIAS</strong></span>
+        </a>
+        <p>Av. Rio Balsas, Santa Fé · Loreto - MA</p>
+        <a href="https://www.instagram.com/barbeariamessias.loreto/" target="_blank" rel="noopener noreferrer">@barbeariamessias.loreto</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase/client-config.js"></script>
+    <script src="supabase/client.js"></script>
+    <script src="agendamento.js"></script>
+</body>
+</html>

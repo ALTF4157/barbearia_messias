@@ -1,0 +1,24 @@
+# Project-specific Supabase connection values
+/supabase/client-config.js
+/supabase/.env
+/supabase/.env.*
+
+# Local environment files
+/.env
+/.env.*
+!/.env.example
+
+# Supabase CLI local state
+/supabase/.temp/
+/supabase/.branches/
+
+# Generated files and dependencies
+/node_modules/
+/dist/
+/build/
+/coverage/
+*.log
+
+# Operating system files
+Thumbs.db
+.DS_Store
