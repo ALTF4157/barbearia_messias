@@ -1,5 +1,4 @@
 # Project-specific Supabase connection values
-/supabase/client-config.js
 /supabase/.env
 /supabase/.env.*
 
